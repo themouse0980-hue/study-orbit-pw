@@ -15,35 +15,39 @@ body{
  overflow:hidden;
 }
 
-/* TOP STUDY ORBIT BAR */
-.orbit-top-bar{
+/* STUDY ORBIT TOP HEADER */
+.orbit-header{
  position:fixed;top:0;left:0;right:0;z-index:300;
- height:56px;
+ height:58px;
  padding:0 14px;
  display:flex;align-items:center;justify-content:space-between;gap:10px;
- background:rgba(6,12,31,.94);
- backdrop-filter:blur(12px);
- border-bottom:1px solid rgba(120,168,255,.25);
+ background:linear-gradient(90deg,#060d22,#0d1b3e);
+ border-bottom:1px solid rgba(56,189,248,.35);
+ box-shadow:0 6px 24px rgba(0,0,0,.45);
 }
 .orbit-brand{
- display:flex;align-items:center;gap:9px;
- font-size:15px;font-weight:900;letter-spacing:.6px;color:#fff;
+ display:flex;align-items:center;gap:10px;
+ color:#fff;text-decoration:none;
 }
-.orbit-brand span:first-child{
- width:34px;height:34px;border-radius:50%;
- display:grid;place-items:center;font-size:18px;
- background:#0d1c3d;border:1.5px solid #38bdf8;
+.orbit-panda-badge{
+ width:38px;height:38px;border-radius:50%;
+ display:grid;place-items:center;font-size:20px;
+ background:#09142c;border:2px solid #f5c45c;
+ box-shadow:0 0 14px rgba(245,196,92,.35);
 }
-.direct-go{
- padding:6px 12px;border-radius:999px;
+.orbit-brand strong{
+ font-size:16px;font-weight:900;letter-spacing:.7px;text-transform:uppercase;
+}
+.orbit-open-btn{
+ padding:7px 12px;border-radius:999px;
  background:rgba(245,196,92,.14);border:1px solid rgba(245,196,92,.45);
  color:#f5c45c;font-size:11px;font-weight:800;text-decoration:none;
 }
 
 /* EMBEDDED FRAME */
 .portal-frame{
- position:fixed;top:56px;left:0;right:0;bottom:0;
- width:100%;height:calc(100vh - 56px);
+ position:fixed;top:58px;left:0;right:0;bottom:0;
+ width:100%;height:calc(100vh - 58px);
  border:0;display:none;background:#fff;
 }
 .portal-frame.show{display:block}
@@ -124,13 +128,13 @@ body{
 </head>
 <body>
 
-<div class="orbit-top-bar">
- <div class="orbit-brand">
-  <span>🐼</span>
-  <span>STUDY ORBIT</span>
- </div>
- <a class="direct-go" href="https://nexuslearnings.ai.studio/pw" target="_blank" rel="noopener">
-  Full Screen ↗
+<div class="orbit-header">
+ <a href="#" class="orbit-brand">
+  <span class="orbit-panda-badge">🐼</span>
+  <strong>STUDY ORBIT</strong>
+ </a>
+ <a class="orbit-open-btn" href="https://nexuslearnings.ai.studio/pw" target="_blank" rel="noopener">
+  Direct Link ↗
  </a>
 </div>
 
